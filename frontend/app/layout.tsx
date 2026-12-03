@@ -40,7 +40,18 @@ export default function RootLayout({
       data-theme="golden-hour"
       className={`${fraunces.variable} ${jakarta.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+      <body className="min-h-full flex flex-col font-sans">
+        {children}
+        <script
+          src="https://melch-ai-os.vercel.app/melch-lead-widget.js"
+          data-source="agriquant-kenya"
+          data-endpoint="https://melch-ai-os.vercel.app/api/leads"
+          data-title="Agriquant Kenya Market Alerts"
+          data-subtitle="Get KAMIS price alerts, weather signals & early pilot access."
+          data-button="Get Alerts"
+          defer
+        />
+      </body>
     </html>
   );
 }
